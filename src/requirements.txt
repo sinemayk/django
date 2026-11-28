@@ -6,3 +6,4 @@ python-dotenv
 django-storages[boto3]
 python-decouple
 django-crispy-forms
+Pillow
