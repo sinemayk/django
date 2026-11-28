@@ -4,3 +4,4 @@ mysqlclient
 boto3
 python-dotenv
 django-storages[boto3]
+python-decouple
